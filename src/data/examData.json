@@ -1,0 +1,46 @@
+{
+  "examen": [
+    {
+      "tipo_pregunta": "opcion_multiple",
+      "pregunta": "Según el documento, ¿cuál es el propósito principal de la gerencia informática?\nA) Exclusivamente la gestión técnica de hardware y software.\nB) Planificar, organizar, dirigir y controlar los recursos tecnológicos, alineando las soluciones digitales con los objetivos estratégicos del negocio.\nC) Diseñar interfaces de usuario para aplicaciones empresariales.\nD) Gestionar únicamente los niveles operativos de una organización.",
+      "respuesta_correcta": "B"
+    },
+    {
+      "tipo_pregunta": "opcion_multiple",
+      "pregunta": "¿Qué marco de referencia ofrece lineamientos para el análisis de negocios, facilitando la identificación de necesidades, la definición de requisitos y la validación de soluciones?\nA) TOGAF\nB) COBIT\nC) BABOK\nD) ITIL",
+      "respuesta_correcta": "C"
+    },
+    {
+      "tipo_pregunta": "opcion_multiple",
+      "pregunta": "¿Cuál de los siguientes no es un nivel clásico en una organización mencionado en el texto?\nA) Estratégico\nB) Táctico\nC) Administrativo\nD) Operativo",
+      "respuesta_correcta": "C"
+    },
+    {
+      "tipo_pregunta": "verdadero_falso",
+      "pregunta": "El diagnóstico organizacional es una herramienta fundamental para evaluar el estado actual de una empresa en términos de estructura, procesos, cultura y tecnología.",
+      "respuesta_correcta": "Verdadero"
+    },
+    {
+      "tipo_pregunta": "verdadero_falso",
+      "pregunta": "TOGAF (The Open Group Architecture Framework) es un marco de arquitectura empresarial que se enfoca exclusivamente en la gestión de servicios de TI a nivel operativo.",
+      "respuesta_correcta": "Falso"
+    },
+    {
+      "tipo_pregunta": "completacion",
+      "pregunta": "El marco _______ (Business Analysis Body of Knowledge) proporciona lineamientos para el análisis de negocios.",
+      "respuesta_correcta": "BABOK"
+    },
+    {
+      "tipo_pregunta": "completacion",
+      "pregunta": "La gerencia informática busca alinear las soluciones digitales con los objetivos _______ del negocio, garantizando eficiencia, seguridad y valor agregado.",
+      "respuesta_correcta": "estratégicos"
+    }
+  ],
+  "titulo": "Examen de Gerencia Informática",
+  "materia": "Gerencia Informática",
+  "tematica": "Fundamentos de Gestión TI",
+  "profesor": "Dr. Carlos Rodríguez",
+  "fecha": "2025-11-20",
+  "cantidadPreguntas": 7,
+  "tipoPreguntas": "mixto"
+}

@@ -1,0 +1,21 @@
+# Dependencias
+node_modules/
+
+# Archivos de build
+dist/
+build/
+
+# Variables de entorno
+.env
+.env.local
+
+# Caché de Vite
+.vite/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Configuración de IDE
+.vscode/
+.idea/
